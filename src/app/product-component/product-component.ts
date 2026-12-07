@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { ProductService } from '../shared/product-service';
 
 @Component({
@@ -10,6 +10,8 @@ import { ProductService } from '../shared/product-service';
 export class ProductComponent {
 
   productService = inject(ProductService)
+  productList = signal<any[]>([])
+
   ngOnInit() {
     this.getProducts()
   }
@@ -18,6 +20,7 @@ export class ProductComponent {
     this.productService.findAll().subscribe({
       next: (res: any) => {
         console.log(res);
+        this.productList.set(res.data);
       },
       error: (err) => {
         console.error(err);
