@@ -1,3 +1,13 @@
+/*
+* File: product-component.ts
+* Author: Szász Benedek
+* Copyright: 2026, Szász Benedek
+* Group: Szoft II-N
+* Date: 2026-12-07
+* Github: https://github.com/BenedekSzasz
+* Licenc: MIT
+*/
+
 import { Component, inject, signal } from '@angular/core';
 import { ProductService } from '../shared/product-service';
 

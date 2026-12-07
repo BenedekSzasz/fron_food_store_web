@@ -1,3 +1,13 @@
+/*
+* File: home-component.spec.ts
+* Author: Szász Benedek
+* Copyright: 2026, Szász Benedek
+* Group: Szoft II-N
+* Date: 2026-12-07
+* Github: https://github.com/BenedekSzasz
+* Licenc: MIT
+*/
+
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { HomeComponent } from './home-component';
